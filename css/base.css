@@ -1,0 +1,30 @@
+/* Token warna & dasar: maroon + pink, satu keluarga dengan banner */
+:root{
+  color-scheme:dark;
+  --bg:#430a1c; --s1:#4a0c1f; --s2:#5e1429; --s3:#4d0e22;
+  --kartu:rgba(74,10,30,.66); --kartu-g:linear-gradient(135deg,rgba(150,32,72,.36),rgba(64,8,24,.62)); --dalam:rgba(62,8,25,.93);
+  --line:rgba(255,100,150,.28); --ink:#fff6f9; --mut:#f6cddb;
+  --bur:#ff3d7f; --bur-d:#c4194f; --bur-l:#ff6b9d;
+  --fill:linear-gradient(135deg,#ff6598,#ff2d75);
+  --r:20px;
+  --head:Manrope,system-ui,sans-serif;
+  --body:DM Sans,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{background:linear-gradient(90deg,#3b0817 0%,#4f0b20 50%,#611029 100%)}   /* sama dengan warna dasar banner */
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:500 15px/1.65 var(--body);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+p{color:var(--mut);margin:0 0 12px}
+h1,h2,h3,.big,footer{font-family:var(--head)}
+button{font:700 14px var(--body);color:var(--ink);cursor:pointer;user-select:none}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--bur-l);outline-offset:2px}
+[hidden]{display:none!important}
+
+/* Latar: aurora burgundy + grain halus */
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;filter:blur(90px);opacity:.6}
+.aurora i:nth-child(1){top:-35vmax;right:-30vmax;background:radial-gradient(circle,rgba(255,77,141,.2),transparent 65%)}
+.aurora i:nth-child(2){bottom:-40vmax;left:-35vmax;background:radial-gradient(circle,rgba(150,12,60,.22),transparent 65%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}

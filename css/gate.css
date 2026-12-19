@@ -1,0 +1,84 @@
+/* Gerbang verifikasi "bukan bot" (Cloudflare Turnstile): kartu kaca di tengah, warna maroon + pink sama dengan web */
+body.gated main{visibility:hidden;height:100vh;overflow:hidden}
+#gate{--gf:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;--gc:#ff6b9d;position:fixed;inset:0;z-index:100;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:max(18px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom));overflow:auto;font-family:var(--gf);color:var(--ink);background:linear-gradient(125deg,#2c0510 0%,#480b1f 55%,#5e1029 100%);transition:opacity .45s ease,transform .45s ease,visibility .45s}
+#gate[hidden]{display:none}
+#gate.keluar{opacity:0;transform:scale(1.025);visibility:hidden;pointer-events:none}
+#gate[data-state=ok]{--gc:#3ddc97}
+#gate[data-state=gagal]{--gc:#ff5a78}
+
+/* latar: grid halus + tiga cahaya melayang */
+.g-bg{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+.g-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,150,190,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,150,190,.07) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at 50% 42%,#000 0%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 42%,#000 0%,transparent 72%)}
+.g-bg i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:g-float 16s ease-in-out infinite}
+.g-bg i:nth-child(1){width:54vmax;height:54vmax;top:-26vmax;right:-20vmax;background:radial-gradient(circle,rgba(255,77,141,.42),transparent 66%)}
+.g-bg i:nth-child(2){width:46vmax;height:46vmax;bottom:-24vmax;left:-18vmax;background:radial-gradient(circle,rgba(190,24,86,.45),transparent 66%);animation-delay:-5s}
+.g-bg i:nth-child(3){width:26vmax;height:26vmax;top:38%;left:58%;background:radial-gradient(circle,rgba(255,170,205,.2),transparent 66%);animation-delay:-9s}
+
+.gate-in{position:relative;width:100%;max-width:440px;margin:auto}
+.g-card{position:relative;padding:34px 26px 22px;border-radius:30px;text-align:center;border:1px solid transparent;
+  background:linear-gradient(rgba(58,8,24,.8),rgba(58,8,24,.8)) padding-box,linear-gradient(150deg,rgba(255,120,168,.9),rgba(255,255,255,.07) 36%,rgba(255,61,127,.55)) border-box;
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 44px 90px -42px rgba(255,61,127,.8);animation:g-in .65s cubic-bezier(.2,.8,.2,1) both}
+
+/* perisai: cincin berdenyut + cincin putus-putus berputar saat menunggu */
+.g-shield{position:relative;width:96px;height:96px;margin:0 auto 18px;display:grid;place-items:center}
+.g-ring{position:absolute;inset:8px;border-radius:50%;border:2px solid var(--gc);opacity:0;animation:g-pulse 2.6s ease-out infinite}
+.g-ring.b{animation-delay:1.3s}
+.g-spin{position:absolute;inset:0;width:100%;height:100%;animation:g-rot 7s linear infinite}
+.g-spin circle{fill:none;stroke:var(--gc);stroke-width:1.6;stroke-dasharray:2 7;stroke-linecap:round;opacity:.75}
+.g-core{position:relative;width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#ff7aa6,#ff2d75);box-shadow:0 12px 30px -8px rgba(255,45,117,.95),inset 0 2px 0 rgba(255,255,255,.35);transition:background .4s,box-shadow .4s}
+#gate[data-state=ok] .g-core{background:linear-gradient(145deg,#59e8ad,#14a56d);box-shadow:0 12px 30px -8px rgba(30,200,130,.9),inset 0 2px 0 rgba(255,255,255,.35)}
+#gate[data-state=gagal] .g-core{background:linear-gradient(145deg,#ff6f86,#c4194f);animation:g-shake .5s}
+.ic{position:absolute;width:34px;height:34px;opacity:0;transform:scale(.6);transition:opacity .25s,transform .35s cubic-bezier(.2,1.4,.4,1)}
+#gate[data-state=muat] .ic-shield,#gate[data-state=tantang] .ic-shield,#gate[data-state=periksa] .ic-shield,#gate:not([data-state]) .ic-shield,
+#gate[data-state=ok] .ic-ok,#gate[data-state=gagal] .ic-bad{opacity:1;transform:none}
+.ic-ok path{stroke-dasharray:30;stroke-dashoffset:30}
+#gate[data-state=ok] .ic-ok path{animation:g-draw .5s .12s ease forwards}
+#gate[data-state=ok] .g-spin,#gate[data-state=gagal] .g-spin{animation-duration:20s}
+#gate[data-state=gagal] .g-ring{animation:none}
+
+.g-site{display:inline-flex;align-items:center;gap:8px;max-width:100%;margin:0 0 14px;padding:6px 14px 6px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,150,190,.28);color:var(--mut);font:600 13px/1.3 var(--gf)}
+.g-site svg{flex:none;width:14px;height:14px;color:var(--gc);transition:color .4s}
+#gdom{overflow-wrap:anywhere;color:#fff}
+#gate h2{font:800 clamp(21px,6vw,25px)/1.25 var(--gf);letter-spacing:-.01em;margin:0 0 8px;color:#fff;text-transform:none}
+#gate p{font:400 14.5px/1.6 var(--gf);color:var(--mut);margin:0}
+
+/* langkah 1-2-3 */
+.g-steps{display:flex;align-items:flex-start;justify-content:center;list-style:none;margin:22px 0 4px;padding:0}
+.g-steps li{position:relative;flex:1;max-width:110px;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11.5px/1.2 var(--gf);color:rgba(246,205,219,.55);transition:color .3s}
+.g-steps li+li::before{content:"";position:absolute;top:13px;right:50%;width:100%;height:2px;background:rgba(255,150,190,.22);transition:background .4s}
+.g-steps b{position:relative;z-index:1;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:700 12px var(--gf);background:#4a0e22;border:2px solid rgba(255,150,190,.3);color:inherit;transition:background .3s,border-color .3s,color .3s,box-shadow .3s}
+.g-steps li.on,.g-steps li.done{color:#fff}
+.g-steps li.on b{border-color:var(--gc);box-shadow:0 0 0 4px rgba(255,107,157,.18);background:#5e1029}
+.g-steps li.done b{background:var(--gc);border-color:var(--gc);color:#2a0818}
+.g-steps li.done::before,.g-steps li.on::before{background:var(--gc)}
+
+/* widget Turnstile */
+.g-ts{position:relative;min-height:65px;margin:20px 0 6px;display:flex;justify-content:center;align-items:center}
+#ts{position:relative;z-index:1;display:flex;justify-content:center;width:100%;border-radius:8px}
+.g-skel,.g-note{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.g-skel{width:min(300px,100%);height:65px;border-radius:8px;background:linear-gradient(90deg,rgba(255,255,255,.05),rgba(255,255,255,.14),rgba(255,255,255,.05));background-size:200% 100%;animation:g-sh 1.4s linear infinite}
+#ts:not(:empty)~.g-skel,#gate[data-state=periksa] .g-skel,#gate[data-state=ok] .g-skel,#gate[data-state=gagal] .g-skel{display:none}
+.g-note{display:none;align-items:center;gap:10px;white-space:nowrap;padding:12px 20px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,150,190,.3);font:600 14px var(--gf);color:#fff}
+#gate[data-state=periksa] .g-note,#gate[data-state=ok] .g-note{display:inline-flex}
+.g-note span{display:none}
+#gate[data-state=periksa] .n-periksa,#gate[data-state=ok] .n-ok{display:inline}
+.g-dot{width:14px;height:14px;border-radius:50%;border:2px solid rgba(255,255,255,.3);border-top-color:var(--gc);animation:g-rot .8s linear infinite}
+#gate[data-state=ok] .g-dot{animation:none;border:0;background:var(--gc);box-shadow:0 0 0 4px rgba(61,220,151,.25)}
+
+#gate #gmsg{margin:12px 0 4px;padding:11px 14px;border-radius:14px;background:rgba(255,90,120,.14);border:1px solid rgba(255,90,120,.45);color:#ffd5df;font-size:13.5px;text-align:left}
+#gate #gmsg:empty{display:none}
+#gulang{width:100%;max-width:300px;margin:10px auto 0;display:block;font-family:var(--gf)}
+.g-foot{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,150,190,.16);font:500 12px var(--gf);color:rgba(246,205,219,.7)}
+.g-foot svg{width:13px;height:13px;color:#f6a04d}
+
+@keyframes g-in{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes g-float{0%,100%{transform:translate(0,0)}50%{transform:translate(-3vmax,3vmax)}}
+@keyframes g-pulse{0%{transform:scale(.72);opacity:.65}100%{transform:scale(1.5);opacity:0}}
+@keyframes g-rot{to{transform:rotate(360deg)}}
+@keyframes g-sh{to{background-position:-200% 0}}
+@keyframes g-draw{to{stroke-dashoffset:0}}
+@keyframes g-shake{20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
+
+@media(max-width:380px){#gate{padding-left:10px;padding-right:10px}.g-card{padding:28px 14px 18px;border-radius:24px}#ts{transform:scale(.92)}}
+@media(max-width:340px){#ts{transform:scale(.86)}.g-ts{min-height:56px}}
+@media(prefers-reduced-motion:reduce){#gate *,#gate{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.g-ring{display:none}}

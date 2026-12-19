@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MuuiScan">
+<defs><linearGradient id="g" x1="6" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#ff4d8d"/><stop offset="1" stop-color="#ff2d75"/></linearGradient></defs>
+<rect width="64" height="64" rx="17" fill="#000"/>
+<rect x="1.5" y="1.5" width="61" height="61" rx="15.5" fill="none" stroke="url(#g)" stroke-width="3"/>
+<path d="M14 24V17a3 3 0 0 1 3-3h7M40 14h7a3 3 0 0 1 3 3v7M50 40v7a3 3 0 0 1-3 3h-7M24 50h-7a3 3 0 0 1-3-3v-7" fill="none" stroke="#ffd6e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 19l11 13-11 15-11-15z" fill="url(#g)"/>
+<path d="M21 32h22" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M26.5 25l5.5 7 5.5-7" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+</svg>

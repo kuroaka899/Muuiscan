@@ -1,0 +1,69 @@
+/* Tema V33: glassmorphism + grain, font baru, tanpa animasi berat */
+:root{
+  --head:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --glass:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.04) 48%,rgba(255,70,130,.09));
+  --glass-line:rgba(255,255,255,.16);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .7 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --bar:64px;
+}
+body{font-family:var(--body);font-weight:500;letter-spacing:.003em}
+h1,h2,h3,.big,footer,.brand,.go{font-family:var(--head)}
+h1{font-weight:800;letter-spacing:-.035em;line-height:1.08}
+h2{letter-spacing:-.01em}
+
+/* latar statis (tanpa animasi blur besar yang bikin lag) */
+.aurora i{animation:none!important;filter:none;opacity:1;will-change:auto}
+.aurora i:nth-child(1){background:radial-gradient(circle,rgba(255,77,141,.22),transparent 62%)}
+.aurora i:nth-child(2){background:radial-gradient(circle,rgba(160,14,66,.3),transparent 62%)}
+body::after{display:none}
+h1 .acc,.tool-intro h2 .acc{animation:none;background:linear-gradient(95deg,#ff4d8d,#ffd0e1 60%,#ff7aa8);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+
+/* kaca + grain */
+.glass{position:relative;isolation:isolate;background:var(--glass);border:1px solid var(--glass-line);
+  -webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(0,0,0,.18),0 18px 40px -22px rgba(0,0,0,.75)}
+.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;background-image:var(--grain);background-size:180px;opacity:.13;pointer-events:none;z-index:0}
+.glass>*{position:relative;z-index:1}
+.box.glass{border-radius:22px}
+.box.glow.glass{border-color:rgba(255,120,168,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 26px 60px -26px rgba(255,61,127,.75)}
+#out .box.who{background:var(--glass);border:1px solid var(--glass-line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 24px 60px -30px rgba(255,61,127,.75)}
+.hl,.item,.tile{background:var(--glass);border-color:var(--glass-line)}
+.item .tile{background:rgba(255,255,255,.05)}
+input,select{font-family:var(--body)}
+input{background:rgba(30,3,14,.45);border-color:rgba(255,255,255,.16)}
+input:focus{background:rgba(30,3,14,.6)}
+
+/* bilah halaman: CEK MOLE | ALL TOOLS (di bawah nama MuuiScan, lengket di atas saat scroll) */
+.topbar-wrap{position:sticky;top:0;z-index:30;display:flex;justify-content:center;padding:6px 0 8px;margin:0 -4px;pointer-events:none}
+.topbar{pointer-events:auto;position:relative;display:grid;grid-template-columns:1fr 1fr;width:min(100%,400px);padding:5px;border-radius:999px;background:rgba(48,6,22,.62)}
+.topbar::after{border-radius:999px}
+.tb-thumb{position:absolute!important;z-index:0!important;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:999px;background:var(--fill);box-shadow:0 8px 22px -6px rgba(255,61,127,.9),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .38s cubic-bezier(.3,.9,.3,1)}
+.topbar[data-on=tools] .tb-thumb{transform:translateX(100%)}
+.topbar button{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:8px;background:none;border:0;border-radius:999px;padding:11px 8px;font:800 12.5px var(--head);letter-spacing:.09em;color:var(--mut);transition:color .25s}
+.topbar button:hover{background:none}
+.topbar button[aria-selected=true]{color:#fff}
+.topbar svg{width:16px;height:16px;flex:none}
+.view{animation:viewIn .35s ease backwards}
+@keyframes viewIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#out nav{top:calc(var(--bar) - 2px)}
+[data-view=tools] header{margin-top:0}
+footer{opacity:.85}
+@media(prefers-reduced-motion:reduce){.view{animation:none}.tb-thumb{transition:none}}
+
+/* V35: banner + nama + bilah halaman menempel di atas, cuma isi di bawahnya yang scroll */
+.pin{position:sticky;top:0;z-index:30;margin:0 -18px;padding:0 18px 4px;background:linear-gradient(90deg,#3b0817 0%,#4f0b20 50%,#611029 100%)}
+/* V37: tanpa bayangan hitam di bawah header; warnanya sama persis dengan latar halaman (gradien horizontal), jadi menyatu */
+.hero{position:relative;margin:0 -18px;height:clamp(118px,34vw,190px);overflow:hidden;pointer-events:none}
+.hero .banner{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 38%}
+.site-brand{position:relative;z-index:1;margin-top:-24px}
+.site-brand .brand{margin-bottom:8px}
+.topbar-wrap{position:static;padding:2px 0 6px;margin:0}
+.sheet{padding-bottom:32px}
+.tool-controls{background:linear-gradient(to bottom,rgba(60,9,28,.97) 78%,rgba(60,9,28,0))}
+
+/* V37d: banner tampil penuh (16:9, tidak terpotong), ikut scroll; cuma nama + bilah yang menempel. UI tidak ikut membesar. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:manipulation}
+.hero{height:auto;aspect-ratio:16/9;max-height:none}
+.hero .banner{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 50%;-webkit-mask-image:linear-gradient(to bottom,#000 90%,transparent);mask-image:linear-gradient(to bottom,#000 90%,transparent)}
+.site-brand{margin-top:2px}

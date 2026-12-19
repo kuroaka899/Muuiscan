@@ -1,0 +1,31 @@
+{
+  "functions": {
+    "api/cek.js": {
+      "maxDuration": 60
+    },
+    "api/tools.js": {
+      "maxDuration": 300
+    },
+    "api/upload.js": {
+      "maxDuration": 60
+    },
+    "api/img.js": {
+      "maxDuration": 30
+    },
+    "api/auralys.js": {
+      "maxDuration": 300
+    },
+    "api/pap.js": {
+      "maxDuration": 60
+    },
+    "api/tpl.js": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/i/:p/:nama",
+      "destination": "/api/img?p=:p"
+    }
+  ]
+}

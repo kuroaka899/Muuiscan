@@ -1,0 +1,121 @@
+/* Editor template (js/vedit.js): layar penuh, gelap, aksen pink. Preview = video asli dari server template. */
+.ve{position:fixed;inset:0;z-index:1200;display:flex;flex-direction:column;background:#07020a;color:#fff;font-family:var(--body);padding-top:env(safe-area-inset-top);overscroll-behavior:contain;user-select:none;-webkit-user-select:none}
+.ve button{font-family:var(--body);color:inherit;border:0;background:none;padding:0}
+.ve svg{display:block;width:100%;height:100%}
+
+.ve-top{flex:none;display:flex;align-items:center;gap:10px;height:54px;padding:0 12px}
+.ve-x{flex:none;width:34px;height:34px;padding:7px!important;border-radius:50%;color:#fff}
+.ve-x:active{background:rgba(255,255,255,.12)}
+.ve-ti{flex:1;min-width:0;font:700 14.5px var(--head);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ve-ex{flex:none;padding:9px 18px!important;border-radius:11px;font:800 13.5px var(--head)!important;color:#fff;background:var(--fill)}
+.ve-ex:disabled{background:rgba(255,255,255,.12);color:rgba(255,255,255,.4)}
+.ve-ex:not(:disabled):active{transform:scale(.97)}
+
+.ve-sw{flex:1;min-height:0;display:grid;place-items:center;padding:5px 12px}
+.ve-stage{position:relative;border-radius:14px;overflow:hidden;background:#0b0309;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 18px 40px -18px rgba(0,0,0,.9)}
+.ve-v{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;background:#0b0309}
+.ve-badge{position:absolute;left:8px;top:8px;padding:5px 10px;border-radius:99px;font:700 11px var(--body);color:#fff;background:rgba(14,4,10,.72);pointer-events:none}
+
+.ve-busy{position:absolute;inset:0;z-index:4;display:grid;place-items:center;background:rgba(7,2,10,.78)}
+.ve-bc{width:min(84%,300px);padding:14px 16px 14px;border-radius:16px;background:rgba(30,12,20,.96);border:1px solid rgba(255,255,255,.12)}
+.ve-br{display:flex;align-items:center;gap:10px;font:700 13px var(--body)}
+.ve-br i{flex:none;width:15px;height:15px;border-radius:50%;border:2.5px solid rgba(255,255,255,.25);border-top-color:#ff8fb5;animation:veSpin .8s linear infinite}
+@keyframes veSpin{to{transform:rotate(360deg)}}
+.ve-bt1{flex:1}
+.ve-bp{font:700 12px var(--body);color:#d9aebf;font-variant-numeric:tabular-nums}
+.ve-bb{margin-top:11px;height:4px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}
+.ve-bb i{display:block;height:100%;transform:scaleX(0);transform-origin:0 50%;background:#ff6fa2;transition:transform .4s linear}
+.ve-bx{display:block;margin:12px auto 0!important;padding:7px 16px!important;border-radius:99px;font:700 12px var(--body);color:#e8bccb;background:rgba(255,255,255,.08)}
+.ve-bx[hidden]{display:none}
+
+.ve-ctl{flex:none;padding:2px 12px 0}
+.ve-prog{position:relative;height:22px;display:flex;align-items:center;touch-action:none;cursor:pointer}
+.ve-prog span{display:block;width:100%;height:3px;border-radius:2px;background:rgba(255,255,255,.18);overflow:hidden}
+.ve-prog i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:0 50%;background:#ff6fa2;will-change:transform}
+.ve-play:active{transform:scale(.94)}
+
+.ve-go{display:block;width:100%;padding:13px 14px!important;border-radius:14px;font:800 14px var(--head)!important;color:#fff;background:var(--fill)}
+.ve-go:disabled{background:rgba(255,255,255,.1);color:rgba(255,255,255,.45)}
+.ve-go:not(:disabled):active{transform:scale(.985)}
+.ve-note{margin:7px 2px 0;text-align:center;font:500 11px/1.45 var(--body);color:#a98494}
+
+.ve-strip::-webkit-scrollbar{display:none}
+.ve-sl{position:relative;flex:none}
+.ve-sm{position:relative;display:block;border-radius:10px;overflow:hidden;background:#1a0710;border:2px solid transparent;outline:1px solid rgba(255,255,255,.14);outline-offset:-1px;box-sizing:border-box}
+.ve-sm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ve-sm b{position:absolute;left:4px;top:3px;font:800 11px var(--body);text-shadow:0 1px 3px #000}
+.ve-pl{position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.75)}
+.ve-pl svg{width:24px;height:24px}
+.ve-sl.fill .ve-sm{border-color:rgba(255,111,162,.7)}
+.ve-rm{position:absolute;right:-5px;top:-5px;width:20px;height:20px;padding:4px!important;border-radius:50%;background:#fff;color:#2a0714}
+
+.ve-sheet{position:absolute;inset:0;z-index:8;display:flex;align-items:flex-end;justify-content:center;background:rgba(5,1,8,.72);animation:fade .2s ease both}
+.ve-sheet[hidden]{display:none}
+.ve-sb{width:min(100%,460px);padding:18px 16px calc(18px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0;background:#1d0a13;border:1px solid rgba(255,255,255,.1);border-bottom:0;animation:sheet .26s cubic-bezier(.3,.9,.3,1) both}
+@media(min-width:640px){.ve-sheet{align-items:center}.ve-sb{border-radius:22px;border-bottom:1px solid rgba(255,255,255,.1)}}
+.ve-sb h4{margin:0 0 10px;font:800 17px var(--head)}
+.ve-sb p{margin:0 0 12px;font:500 13px/1.55 var(--body);color:#ecc6d4}
+.ve-sm2{font-size:12px!important;color:#b8909f!important}
+.ve-opt{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:12px}
+.ve-opt button{padding:13px 8px;border-radius:14px;font:800 16px var(--head);text-align:center;background:rgba(255,255,255,.07);border:2px solid transparent}
+.ve-opt button small{display:block;margin-top:3px;font:500 11px var(--body);color:#c9a0b1}
+.ve-opt button.on{border-color:#ff6fa2;background:rgba(255,77,141,.16)}
+.ve-bt{display:flex;gap:9px}
+.ve-bt button{flex:1;padding:13px 10px;border-radius:13px;font:800 13.5px var(--head);background:rgba(255,255,255,.11)}
+.ve-bt .pri{background:var(--fill);color:#fff}
+.ve-rv{display:block;width:auto;max-width:100%;max-height:46dvh;margin:0 auto 10px;border-radius:12px;background:#000}
+
+@media(max-height:620px){.ve-note{display:none}.ve-top{height:46px}.ve-row{min-height:38px}.ve-play{width:38px;height:38px;padding:9px!important}}
+@media(prefers-reduced-motion:reduce){.ve-sheet,.ve-sb,.ve-br i{animation:none}}
+
+/* ===== V45c: tata letak dirapikan ===== */
+.ve-ctl{padding:0 14px}
+.ve-row{display:flex;align-items:center;gap:10px;min-height:48px}
+.ve-play{flex:none;width:38px;height:38px;padding:9px!important;border-radius:50%;background:rgba(255,255,255,.12)}
+.ve-play:active{transform:scale(.94)}
+.ve-time{flex:1;min-width:0;font:700 12.5px var(--body);color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ve-sty{flex:none;display:flex;padding:3px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1)}
+.ve-sty button{padding:7px 12px;border-radius:99px;font:700 11.5px var(--body);color:#d9aebf;white-space:nowrap;background:none}
+.ve-sty button.on{color:#fff;background:var(--fill);box-shadow:0 6px 14px -8px rgba(255,61,127,.9)}
+.ve-sty button:disabled{opacity:.35}
+.ve-snd{position:absolute;right:8px;bottom:8px;z-index:3;width:34px;height:34px;padding:8px!important;border-radius:11px;background:rgba(0,0,0,.55);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.ve-pp{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;padding:15px;border-radius:50%;background:rgba(0,0,0,.5);color:#fff;pointer-events:none;z-index:2}
+.ve-pp[hidden]{display:none}
+.ve-slots{flex:none;padding:6px 14px 0}
+.ve-sh{display:flex;align-items:baseline;justify-content:space-between;margin:0 2px 8px}
+.ve-sh b{font:800 13.5px var(--head)}
+.ve-cnt{font:600 11.5px var(--body);color:#d9aebf}
+.ve-strip{flex:none;display:flex;gap:10px;overflow-x:auto;margin:0 -14px;padding:4px 14px 8px;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.ve-sm{border-radius:12px}
+.ve-act{flex:none;padding:4px 14px calc(14px + env(safe-area-inset-bottom))}
+.ve-note{margin:8px 2px 0;text-align:center;font:500 11px/1.45 var(--body);color:#a98494}
+.ve-note:empty{display:none}
+@media(max-height:700px){.ve-note{display:none}.ve-strip{padding-bottom:4px}}
+
+/* V46h: ikon pensil di slot yang sudah berisi foto */
+.ve-pe{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;padding:7px;border-radius:50%;color:#fff;background:rgba(0,0,0,.55);pointer-events:none}
+
+/* V47: slot kosong menampilkan potongan frame template (seperti situs sumber), pensil menandakan bisa diganti */
+.ve-sm .ve-fr{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.55) saturate(.9)}
+.ve-sm .ve-pl{background:rgba(0,0,0,.18)}
+.ve-sm .ve-pl svg{width:22px;height:22px;padding:5px;box-sizing:content-box;border-radius:50%;background:rgba(0,0,0,.5)}
+
+/* V48: tampilan memuat seperti situs sumber (cover blur + "Downloading %"), catatan HD, panah geser slot */
+.ve-stage.ld .ve-v{filter:blur(16px) saturate(1.1);transform:scale(1.1)}
+.ve-stage.ld .ve-busy{background:rgba(7,2,10,.18)}
+.ve-stage.ld .ve-bc{width:auto;min-width:156px;padding:11px 14px 10px;border-radius:12px}
+.ve-stage.ld .ve-br{justify-content:space-between}
+.ve-stage.ld .ve-bb{margin-top:8px}
+.ve-hd{flex:none;margin:4px 14px 0;text-align:center;font:500 11px/1.4 var(--body);color:#a98494}
+.ve-stw{position:relative}
+.ve-nx{position:absolute;right:-6px;top:50%;width:30px;height:30px;margin-top:-19px;padding:6px!important;border-radius:50%;color:#fff;background:rgba(7,2,10,.78);box-shadow:0 0 14px 8px rgba(7,2,10,.7)}
+.ve-nx[hidden]{display:none}
+@media(max-height:620px){.ve-hd{display:none}}
+
+/* V48b: video contoh gagal dimuat */
+.ve-gl{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center;background:rgba(7,2,10,.6)}
+.ve-gl[hidden]{display:none}
+.ve-gl p{margin:0;font:600 12.5px/1.4 var(--body);color:#f6d3df}
+.ve-gl button{padding:8px 16px!important;border-radius:99px;font:700 12px var(--body);background:var(--fill);color:#fff}
+
+.ve-sm .ve-fr0{position:absolute;inset:0;background:linear-gradient(160deg,#5a1230,#2a0714)}
