@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MuuiScan: Intip Isi Akun Mobile Legends dan Semua Tools</title>
+<meta name="description" content="Intip isi akun Mobile Legends cukup pakai User ID dan Zone ID. Lihat profil, rank tertinggi, jumlah skin, win rate, riwayat match, sampai hero andalan dalam sekali cek. Ada juga kumpulan tools seru seperti AI Image, Canvas, Maker, dan Pap Cecan yang siap dipakai langsung dari HP.">
+<link rel="canonical" href="https://jelanxmuui.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MuuiScan">
+<meta property="og:locale" content="id_ID">
+<meta property="og:url" content="https://jelanxmuui.com/">
+<meta property="og:title" content="MuuiScan: Intip Isi Akun Mobile Legends dan Semua Tools">
+<meta property="og:description" content="Intip isi akun Mobile Legends cukup pakai User ID dan Zone ID. Lihat profil, rank tertinggi, jumlah skin, win rate, riwayat match, sampai hero andalan dalam sekali cek. Ada juga kumpulan tools seru seperti AI Image, Canvas, Maker, dan Pap Cecan yang siap dipakai langsung dari HP.">
+<meta property="og:image" content="https://jelanxmuui.com/assets/og-wide.jpg">
+<meta property="og:image:secure_url" content="https://jelanxmuui.com/assets/og-wide.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tampilan MuuiScan: Intip isi akun Mobile Legends">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MuuiScan: Intip Isi Akun Mobile Legends dan Semua Tools">
+<meta name="twitter:description" content="Intip isi akun Mobile Legends cukup pakai User ID dan Zone ID. Lihat profil, rank tertinggi, jumlah skin, win rate, riwayat match, sampai hero andalan dalam sekali cek. Ada juga kumpulan tools seru seperti AI Image, Canvas, Maker, dan Pap Cecan yang siap dipakai langsung dari HP.">
+<meta name="twitter:image" content="https://jelanxmuui.com/assets/og-wide.jpg">
+<meta name="twitter:image:alt" content="Tampilan MuuiScan: Intip isi akun Mobile Legends">
+<meta name="theme-color" content="#0b0405">
+<link rel="icon" href="assets/logo.svg">
+<link rel="preload" as="image" href="assets/gerbang/daun.svg">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/grenze-gotisch-600.woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;600;700;800&family=Figtree:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/tools.css">
+<link rel="stylesheet" href="css/pap.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/studio.css">
+<link rel="stylesheet" href="css/ios.css">
+<link rel="stylesheet" href="css/muui.css">
+<link rel="stylesheet" href="css/gate.css">
+</head>
+<body class="gated">
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt" aria-describedby="gd" data-state="muat">
+  <div class="g-langit" aria-hidden="true"><i class="g-bulan"></i><i class="g-awan"></i><i class="g-awan b"></i><i class="g-bukit"></i></div>
+  <canvas class="g-kanvas" id="gBelakang" aria-hidden="true"></canvas>
+  <div class="g-dunia" aria-hidden="true">
+    <i class="g-pagar kiri"></i><i class="g-pagar kanan"></i>
+    <img class="g-tiang kiri" src="assets/gerbang/tiang.svg" alt=""><img class="g-tiang kanan" src="assets/gerbang/tiang.svg" alt="">
+    <i class="g-sinar"></i>
+    <div class="g-daun kiri"><img src="assets/gerbang/daun.svg" alt=""></div>
+    <div class="g-daun kanan"><img src="assets/gerbang/daun.svg" alt=""></div>
+    <div class="g-kunci" id="gKunci"><i class="g-pendar"></i>
+      <svg viewBox="0 0 120 120"><defs><radialGradient id="gk1" cx=".4" cy=".32" r=".8"><stop offset="0" stop-color="#8a2c3b"/><stop offset=".5" stop-color="#3d101a"/><stop offset="1" stop-color="#1a070c"/></radialGradient></defs>
+        <g class="k-kelopak" fill="#22090f" stroke="#d5606c" stroke-width="1.1"><path id="gkp" d="M60 20C49 17 48 5 60 1C72 5 71 17 60 20Z"/><use href="#gkp" transform="rotate(45 60 60)"/><use href="#gkp" transform="rotate(90 60 60)"/><use href="#gkp" transform="rotate(135 60 60)"/><use href="#gkp" transform="rotate(180 60 60)"/><use href="#gkp" transform="rotate(225 60 60)"/><use href="#gkp" transform="rotate(270 60 60)"/><use href="#gkp" transform="rotate(315 60 60)"/></g>
+        <circle cx="60" cy="60" r="42" fill="url(#gk1)" stroke="#080204" stroke-width="5"/><circle cx="60" cy="60" r="42" fill="none" stroke="#ff9aa0" stroke-opacity=".75" stroke-width="1.3"/>
+        <circle cx="60" cy="60" r="28" fill="#17060a" stroke="#c4505c" stroke-opacity=".7" stroke-width="1.2"/>
+        <path class="k-lubang" d="M60 42a10.5 10.5 0 0 1 5.6 19.4L69 77H51l3.4-15.6A10.5 10.5 0 0 1 60 42z"/></svg>
+      <svg class="k-gerigi" viewBox="0 0 120 120"><circle cx="60" cy="60" r="35" fill="none" stroke="#ffb7ae" stroke-width="3" stroke-dasharray="1.6 7.56" stroke-linecap="round"/></svg></div>
+  </div>
+  <div class="g-kabut" aria-hidden="true"><i></i><i></i></div>
+  <canvas class="g-kanvas" id="gDepan" aria-hidden="true"></canvas>
+  <div class="g-nama"><img src="assets/logo.svg" alt=""><span>Muui</span></div>
+  <div class="g-teks">
+    <h2 id="gt">Bentar ya</h2>
+    <p id="gd" aria-live="polite">Gerbangnya lagi disiapin.</p>
+    <div class="g-ts"><div id="ts"></div><i class="g-tunggu" aria-hidden="true"></i><button type="button" class="go" id="gulang" hidden>Coba lagi</button></div>
+  </div>
+</div>
+<div class="fx" aria-hidden="true"><svg class="pita" viewBox="0 0 400 800" preserveAspectRatio="none"><defs><linearGradient id="pt1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff1f3d" stop-opacity="0"/><stop offset=".55" stop-color="#e01230" stop-opacity=".5"/><stop offset="1" stop-color="#ff3a52" stop-opacity=".1"/></linearGradient><linearGradient id="pt2" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ff1f3d" stop-opacity="0"/><stop offset=".6" stop-color="#c30f2a" stop-opacity=".42"/><stop offset="1" stop-color="#ff3a52" stop-opacity=".08"/></linearGradient><linearGradient id="pt3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5a6e" stop-opacity="0"/><stop offset=".5" stop-color="#ff5a6e"/><stop offset="1" stop-color="#ff5a6e" stop-opacity="0"/></linearGradient></defs>
+<g fill="url(#pt1)"><path d="M150 -10C230 60 330 40 420 -20L420 10C330 74 220 84 150 -10Z"/><path d="M250 330C320 372 380 340 420 250L420 292C382 372 316 396 250 330Z"/><path d="M190 640C270 700 360 690 420 610L420 634C356 712 262 720 190 640Z"/></g>
+<g fill="url(#pt2)"><path d="M-20 130C10 230 90 270 170 262C90 290 -6 262 -20 170Z"/><path d="M-20 480C30 560 100 580 190 548C110 604 16 588 -20 520Z"/></g>
+<g fill="none" stroke="url(#pt3)" stroke-width="1.2"><path opacity=".55" vector-effect="non-scaling-stroke" d="M150 -10C220 84 330 74 420 10"/><path opacity=".5" vector-effect="non-scaling-stroke" d="M250 330C316 396 382 372 420 292"/><path opacity=".45" vector-effect="non-scaling-stroke" d="M-20 170C-6 262 90 290 170 262"/><path opacity=".4" vector-effect="non-scaling-stroke" d="M-20 520C16 588 110 604 190 548"/><path opacity=".4" vector-effect="non-scaling-stroke" d="M190 640C262 720 356 712 420 634"/></g></svg><div class="bara"></div><canvas id="periLatar"></canvas></div>
+<main>
+  <i id="tandaAtas" class="tanda" aria-hidden="true"></i>
+  <header class="mu-top">
+    <a class="logo" href="#home"><img src="assets/logo.svg" alt=""><span><b>Muui</b><small>More Than Just Tools.</small></span></a>
+    <div class="mu-act">
+      <button type="button" class="round" id="btnSearch" aria-label="Cari tool"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button>
+      <button type="button" class="round" id="btnMenu" aria-label="Buka menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </header>
+
+  <div class="dock" role="navigation" aria-label="Menu utama">
+    <i class="dock-ind" aria-hidden="true"></i>
+    <a href="#home" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Beranda</span></a>
+    <a href="#tools" data-nav="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7a4 4 0 015-4l-2.5 2.5L17 7.5l2 .5L21.5 5.5a4 4 0 01-5 5L8 19a2 2 0 01-3-3l8.5-8.5zM4 4l3 1 4 4-2 2-4-4z"/></svg><span>Tools</span></a>
+    <a href="#activity" data-nav="activity"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Aktivitas</span></a>
+    <a href="#developer" data-nav="developer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg><span>Developer</span></a>
+  </div>
+
+  <div class="menu" id="menu" hidden>
+    <div class="menu-back" data-x></div>
+    <aside class="menu-panel" aria-label="Menu">
+      <div class="menu-head"><b>Menu</b><button type="button" class="round" data-x aria-label="Tutup menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <a href="#home">Beranda</a><a href="#tools">Semua Tools</a><a href="#tools/AI Image">AI Image</a><a href="#tools/Canvas">Canvas</a><a href="#tools/Maker">Maker</a><a href="#tools/Tools">Tools</a><a href="#tools/Pap Cecan">Pap Cecan</a><a href="#tools/AMPREM">Amprem</a><a href="#tools/Search">Search</a><a href="#cek">Cek Mole</a><a href="#developer">Developer</a>
+    </aside>
+  </div>
+
+  <div class="sheet">
+  <section id="v-home" class="view" data-view="home">
+    <div class="hero-grid">
+      <div class="hx rv" style="--i:0">
+        <div class="hero-in">
+          <img class="hero-img" src="assets/banner-muui.webp" srcset="assets/banner-muui-1200.webp 1200w, assets/banner-muui.webp 2000w" sizes="(min-width:620px) 1000px, 430px" width="2000" height="750" fetchpriority="high" alt="Gadis berambut merah dengan mata menyala membingkai wajahnya dengan jari">
+          <div class="hero-shade"></div>
+          <span class="live"><i></i>LIVE REACTOR</span>
+          <div class="hero-tx"><small>Welcome Back,</small><strong>Muui<em>.</em></strong><p>Explore powerful tools with a seamless experience.</p></div>
+          <a class="explore" href="#tools">Explore Tools <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <ul class="matrix rv" style="--i:1">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v3a7 7 0 01-1 4M8.5 20a9 9 0 001-5v-4a2.5 2.5 0 015 0v2a13 13 0 01-.8 6M5.5 17a12 12 0 00.5-4v-2a6 6 0 0112 0v3a15 15 0 01-.3 3M4 8a9 9 0 0116 0"/></svg><div><span>Session Matrix</span><b><i class="mu-ok"></i>System Identity</b></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><div><span>Negara</span><b id="i-negara">Memuat…</b></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><div><span>Device</span><b id="i-device">Memuat…</b></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg><div><span>Browser</span><b id="i-browser">Memuat…</b></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="2"/><path d="M12 12v9M7 15a7 7 0 010-10M17 5a7 7 0 010 10"/></svg><div><span>Status</span><b id="i-status">Memuat…</b></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="16" height="8" rx="2"/><path d="M22 11v2M6 11v2M9 11v2"/></svg><div><span>Battery</span><b><span id="i-batre">…</span><span class="batt"><i id="i-bar"></i></span></b></div></li>
+      </ul>
+    </div>
+    <div class="mu-sec"><h2>Our Featured Tools</h2><a href="#tools">See All <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <div class="featured"><a class="ft rv" style="--i:0" href="#tools/AI Image"><span class="ft-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2v-8M4 17l5-5 5 5 2-2 4 4M18 2v6M15 5h6"/></svg></span><span class="ft-tx"><b>AI Image</b><small>Buat gambar AI dari teks</small></span><span class="ft-tag">AI IMAGE</span><span class="ft-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="ft rv" style="--i:1" href="#tools/Canvas"><span class="ft-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c-5 2-9 6-11 10l2 2c4-2 8-6 9-12zM9 14c-3 0-3 3-5 5 3 1 7 0 7-3"/></svg></span><span class="ft-tx"><b>Canvas</b><small>Kanvas kreatif bebas</small></span><span class="ft-tag">CANVAS</span><span class="ft-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="ft rv" style="--i:2" href="#tools/Maker"><span class="ft-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l3-3 13 13-3 3zM15 5l3-2 3 3-2 3M9 15l-5 2v3h3l2-5M8 8l2-2M14 14l2-2"/></svg></span><span class="ft-tx"><b>Maker</b><small>Buat kreasi konten instan</small></span><span class="ft-tag">MAKER</span><span class="ft-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="ft rv" style="--i:3" href="#tools/Tools"><span class="ft-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18M12 11v4"/></svg></span><span class="ft-tx"><b>Tools</b><small>Semua alat bantu editing</small></span><span class="ft-tag">TOOLS</span><span class="ft-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="ft rv" style="--i:4" href="#tools/Pap Cecan"><span class="ft-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13.5" r="3.5"/></svg></span><span class="ft-tx"><b>Pap Cecan</b><small>Gambar pap &amp; cecan acak</small></span><span class="ft-tag">CAMERA</span><span class="ft-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="ft rv" style="--i:5" href="#tools/AMPREM"><span class="ft-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg></span><span class="ft-tx"><b>Amprem</b><small>Cari preset Alight Motion</small></span><span class="ft-tag">PRESET</span><span class="ft-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="ft rv" style="--i:6" href="#tools/Search"><span class="ft-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></span><span class="ft-tx"><b>Search</b><small>Cari tool &amp; aset tercepat</small></span><span class="ft-tag">SEARCH</span><span class="ft-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="ft rv" style="--i:7" href="#cek"><span class="ft-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10a5 5 0 015 5v2a3 3 0 01-5.5 1.6L15 14H9l-1.5 1.6A3 3 0 012 14v-2a5 5 0 015-5zM7 9.5v4M5 11.5h4M16 10.5h.1M18 12.5h.1"/></svg></span><span class="ft-tx"><b>Cek Mole</b><small>Intip isi akun Mobile Legends</small></span><span class="ft-tag">MLBB</span><span class="ft-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+  </section>
+
+  <section id="v-activity" class="view" data-view="activity" hidden>
+    <div class="mu-sec"><h2>Tool terakhir dibuka</h2></div><div id="recentTools" class="mu-list"></div>
+    <div class="mu-sec"><h2>Akun terakhir dicek</h2></div><div id="recentCek" class="mu-list"></div>
+    <button type="button" class="explore wipe" id="btnWipe" hidden>Hapus riwayat di perangkat ini</button>
+  </section>
+
+  <!-- ============ DEVELOPER: ganti nama, about, dan judul lagu di sini. Foto: assets/dev-muui.webp & dev-jelan.webp ============ -->
+  <section id="v-developer" class="view" data-view="developer" hidden>
+    <div class="dev-judul"><h2>Developer</h2><p>Yang bikin web ini, cuma berdua.</p></div>
+    <div class="devs">
+      <article class="dev dev-muui rvd" style="--i:0">
+        <div class="dev-in">
+          <div class="dev-foto" data-huruf="M"><img src="assets/dev-muui.webp" width="736" height="709" loading="lazy" decoding="async" alt="Muui, berambut hitam dikepang dengan mata biru, tersenyum"></div>
+          <canvas class="dev-peri" aria-hidden="true"></canvas>
+          <div class="dev-tx">
+            <h3><span>Muui</span><svg class="centang" viewBox="0 0 24 24" role="img" aria-label="Terverifikasi"><path class="ct-dasar" d="M12 1.6l2.7 2 3.3-.1 1 3.2 2.7 1.9-1.1 3.2 1.1 3.2-2.7 1.9-1 3.2-3.3-.1-2.7 2-2.7-2-3.3.1-1-3.2-2.7-1.9 1.1-3.2-1.1-3.2 2.7-1.9 1-3.2 3.3.1z"/><path class="ct-garis" pathLength="1" d="M7.6 12.1l3 3 5.8-6.1"/></svg></h3>
+            <p>Iya, nama webnya dari namaku. Aku yang bawel soal tampilan, tombol geser dikit aja ketahuan.</p>
+            <div class="lagu" data-lagu="muui" role="group" aria-label="Lagu Muui: In This Darkness">
+              <div class="lg-cover" aria-hidden="true"><i class="lg-piringan"><b></b></i><img src="assets/dev-muui.webp" alt="" loading="lazy" decoding="async"></div>
+              <div class="lg-isi">
+                <b class="lg-judul">In This Darkness</b>
+                <div class="lg-gel"><canvas aria-hidden="true"></canvas><input type="range" min="0" max="14.94" step="0.1" value="0" aria-label="Posisi lagu In This Darkness"></div>
+                <div class="lg-waktu"><span>0:00</span><span>0:14</span></div>
+              </div>
+              <button type="button" class="lg-main" aria-label="Putar In This Darkness" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lg-p" d="M8.5 5.4v13.2c0 .8.9 1.3 1.6.9l10-6.6c.6-.4.6-1.3 0-1.7l-10-6.6c-.7-.5-1.6 0-1.6.8z"/><path class="lg-j" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="dev dev-jelan rvd" style="--i:1">
+        <div class="dev-in">
+          <div class="dev-foto" data-huruf="J"><img src="assets/dev-jelan.webp" width="736" height="736" loading="lazy" decoding="async" alt="Jelan, berambut hitam memakai hoodie putih, wajahnya tertutup tangan"></div>
+          <canvas class="dev-peri" aria-hidden="true"></canvas>
+          <div class="dev-tx">
+            <h3><span>Jelan</span><svg class="centang" viewBox="0 0 24 24" role="img" aria-label="Terverifikasi"><path class="ct-dasar" d="M12 1.6l2.7 2 3.3-.1 1 3.2 2.7 1.9-1.1 3.2 1.1 3.2-2.7 1.9-1 3.2-3.3-.1-2.7 2-2.7-2-3.3.1-1-3.2-2.7-1.9 1.1-3.2-1.1-3.2 2.7-1.9 1-3.2 3.3.1z"/><path class="ct-garis" pathLength="1" d="M7.6 12.1l3 3 5.8-6.1"/></svg></h3>
+            <p>Gue yang ngoding. Ada tool yang error? Bilang aja, ntar gue benerin. Mukanya nggak usah dicari.</p>
+            <div class="lagu" data-lagu="jelan" role="group" aria-label="Lagu Jelan: Watch (Instrumental)">
+              <div class="lg-cover" aria-hidden="true"><i class="lg-piringan"><b></b></i><img src="assets/dev-jelan.webp" alt="" loading="lazy" decoding="async"></div>
+              <div class="lg-isi">
+                <b class="lg-judul">Watch (Instrumental)</b>
+                <div class="lg-gel"><canvas aria-hidden="true"></canvas><input type="range" min="0" max="23.64" step="0.1" value="0" aria-label="Posisi lagu Watch (Instrumental)"></div>
+                <div class="lg-waktu"><span>0:00</span><span>0:23</span></div>
+              </div>
+              <button type="button" class="lg-main" aria-label="Putar Watch (Instrumental)" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lg-p" d="M8.5 5.4v13.2c0 .8.9 1.3 1.6.9l10-6.6c.6-.4.6-1.3 0-1.7l-10-6.6c-.7-.5-1.6 0-1.6.8z"/><path class="lg-j" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ HALAMAN 1: CEK MOLE ============ -->
+  <section id="v-cek" class="view" data-view="cek" hidden>
+    <div class="cek-head">
+      <a class="mu-back" href="#home">‹ Beranda</a>
+      <h1>Intip isi akun <span class="acc">Mobile Legends</span></h1>
+      <p>Cukup User ID dan Zone ID. Langsung keluar profil, rank, koleksi skin, win rate, riwayat match, sampai hero andalan.</p>
+    </div>
+
+    <form id="f" class="box glow glass" autocomplete="off">
+      <div class="row">
+        <label>User ID<input id="u" inputmode="numeric" placeholder="12345678" required></label>
+        <label>Zone ID<input id="z" inputmode="numeric" placeholder="1234" maxlength="8" required></label>
+      </div>
+      <button class="go" id="b">Cek akun sekarang</button>
+      <p class="hint">Bisa paste langsung <b>12345678 (1234)</b>, nanti otomatis dipisah.</p>
+    </form>
+
+    <section id="history" class="box glass" hidden>
+      <div class="hhead"><h2>Terakhir dicek</h2><button type="button" class="ghost" id="hclear">Hapus semua</button></div>
+      <div id="hlist" class="hlist"></div>
+    </section>
+
+    <div id="load" role="status"><div class="ring"></div><p>Lagi ngambil data akun…</p></div>
+    <div id="msg" role="alert"></div>
+    <div id="out"></div>
+
+    <section id="info">
+      <div class="box glass"><h2>Cara cari ID kamu</h2>
+        <p>Buka Mobile Legends, tap foto profil di pojok kiri atas. Di bawah nickname ada angka seperti 12345678 (1234). Angka depan itu User ID, yang di dalam kurung Zone ID.</p></div>
+      <div class="box glass"><h2>Sering ditanya</h2>
+        <details><summary>Perlu password akun?</summary><p>Tidak. Cukup User ID dan Zone ID. Jangan pernah kasih password ke web cek ID mana pun.</p></details>
+        <details><summary>Kenapa ada data kosong?</summary><p>Yang tampil cuma data yang dikirim server sumber. Data yang tidak tersedia disembunyikan.</p></details>
+        <details><summary>Estimasi diamond itu akurat?</summary><p>Itu perkiraan dari server sumber, bukan angka resmi dari Moonton.</p></details>
+      </div>
+    </section>
+  </section>
+
+  <!-- ============ TOOLS ============ -->
+  <section id="v-tools" class="view" data-view="tools" hidden>
+    <section id="toolbox" class="toolbox">
+      <div class="tool-intro">
+        <span class="eyebrow">MUUI TOOLS</span>
+        <h2 id="toolTitle">Semua Tools</h2>
+        <p>Hasil muncul langsung di panel, tanpa pindah halaman.</p>
+      </div>
+      <section class="st-hub" aria-label="Muui Creative Lab" hidden>
+        <div class="st-hub-top"><span class="st-hub-tag">Creative Studio</span><span class="st-live"><i></i>AI Image</span></div>
+        <h3>Ubah ide jadi <span class="acc">visual.</span></h3>
+        <p class="st-hub-sub">Pilih studio, tulis ide atau unggah foto, hasilnya muncul dalam hitungan detik.</p>
+        <div class="st-cards">
+          <button type="button" class="st-card" data-ai-feature="generator">
+            <span class="st-ico"><svg viewBox="0 0 24 24"><path d="M12 2.5l1.9 5.6 5.6 1.9-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9z" fill="currentColor"/><path d="M18.5 14.5l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9z" fill="currentColor" opacity=".7"/></svg></span>
+            <span class="st-copy"><b>AI Image Generator</b><small>Tulis ide, pilih style, jadi gambar</small><span class="st-tags"><i>Teks ke gambar</i><i>Foto referensi</i></span></span>
+            <span class="st-go-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </button>
+          <button type="button" class="st-card" data-ai-feature="morph">
+            <span class="st-ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="12" r="6" fill="currentColor" opacity=".55"/></svg></span>
+            <span class="st-copy"><b>AI Morph</b><small>Ubah fotomu jadi karakter dan figurine</small><span class="st-tags"><i>Ratusan style</i><i>Dari foto</i></span></span>
+            <span class="st-go-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </button>
+          <button type="button" class="st-card" data-ai-feature="art">
+            <span class="st-ico"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c1.2 0 2-.8 2-1.8 0-.5-.2-.9-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8H17a4 4 0 004-4c0-4.4-4-8-9-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="11" r="1.3" fill="currentColor"/><circle cx="10.5" cy="7.2" r="1.3" fill="currentColor"/><circle cx="15.5" cy="7.6" r="1.3" fill="currentColor"/></svg></span>
+            <span class="eror-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5L22 20.5H2zM12 10v4.5M12 17.5v.1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Lagi eror</span>
+            <span class="st-copy"><b>AI Art Generator</b><small>Anime, manga, Ghibli, ilustrasi</small><span class="st-tags"><i>14 style</i><i>Dari foto</i></span></span>
+            <span class="st-go-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </button>
+        </div>
+        <div id="aiFeatureNotice" class="ai-feature-notice" hidden></div>
+      </section>
+      <i id="tandaCari" class="tanda" aria-hidden="true"></i>
+      <div class="tool-controls">
+        <input id="toolSearch" type="search" placeholder="Cari tool, misal: poster, hijab, lirik…" aria-label="Cari tool">
+        <div id="toolTabs" class="tool-tabs" role="tablist" aria-label="Kategori tools"></div>
+      </div>
+      <div id="toolCount" class="tool-count"></div>
+      <div id="toolGrid" class="tool-grid"></div>
+      <div id="toolMore" class="tool-more" hidden></div>
+      <div id="toolResult" class="tool-result" aria-live="polite" hidden></div>
+    </section>
+  </section>
+
+  <footer>Made by <b>Mujotz</b></footer>
+  </div>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/sfx.js"></script>
+<script type="module" src="js/ios.js"></script>
+<script type="module" src="js/tools.js"></script>
+<script type="module" src="js/main.js"></script>
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/lagu.js"></script>
+</body>
+</html>

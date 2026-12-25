@@ -1,0 +1,31 @@
+/* ============================================================
+   MuuiScan: satu tema saja (maroon + pink, tampilan asli).
+   Tema ungu / hitam / putih sudah dihapus supaya ringan.
+   ============================================================ */
+:root{
+  color-scheme:dark;
+  --bg:#430a0f; --pg:linear-gradient(90deg,#3b080d 0%,#4f0b11 50%,#611017 100%);
+  --s0:#3a070c; --s1:#4a0c12; --s2:#5e141b; --s3:#6d1a22;
+  --kartu:rgba(74,10,16,.66); --kartu-g:linear-gradient(135deg,rgba(150,32,43,.36),rgba(64,8,13,.62)); --dalam:rgba(62,8,13,.93);
+  --line:rgba(255,100,114,.28); --ink:#fff6f7; --mut:#f6cdd1; --mut2:#d79aa0;
+  --bur:#ff3d4f; --bur-d:#c41929; --bur-l:#ff6b79; --ac-soft:#ffc4ca;
+  --ac:255,61,79; --ac2:255,150,160; --dk:44,5,9; --wh:255,255,255; --md:120,22,32;
+  --fill:linear-gradient(135deg,#ff6573,#ff2d41);
+  --on:#fff; --r:20px; --rb:999px; --hi:#fff;
+  --head:"Bricolage Grotesque",system-ui,sans-serif; --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"Figtree",system-ui,sans-serif;
+  --glass-line:rgba(255,255,255,.16);
+}
+html{background:var(--bg)}
+body{font-family:var(--body)}
+h1,h2,h3,.big,footer,.brand,.go{font-family:var(--head)}
+.go{color:var(--on)}
+input::placeholder{color:var(--mut2)}
+input{background:rgba(var(--dk),.5);color:var(--ink)}
+input:focus{background:rgba(var(--dk),.75)}
+.box,.box.glass{border-radius:max(var(--r),22px)}
+.topbar,.topbar::after{border-radius:var(--rb)}
+.topbar{background:rgba(var(--dk),.6)}
+.tb-thumb{border-radius:var(--rb)}
+.topbar button{border-radius:var(--rb)}
+.hero{background:transparent}   /* V54b: poster sudah di atribut video; latar halaman tembus lewat tepi banner yang memudar */
+.hero .banner{background:transparent}

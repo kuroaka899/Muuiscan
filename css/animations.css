@@ -1,0 +1,23 @@
+/* Teks: warna solid cerah (tanpa animasi warna) */
+.big,.go,nav button.on,.ava{background:var(--fill);color:#fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes drift{50%{transform:translate(-6vmax,5vmax) scale(1.08)}}
+@keyframes sweep{to{transform:translateX(120%)}}
+@keyframes toast{0%{opacity:0;transform:translate(-50%,14px)}12%,86%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,14px)}}
+
+.aurora i:nth-child(1){animation:drift 22s ease-in-out infinite}
+.aurora i:nth-child(2){animation:drift 28s ease-in-out infinite reverse}
+.in{animation:up .45s ease-out}
+.in .grid>.tile,.in .item,.in .hl{opacity:0;animation:up .5s ease-out forwards;animation-delay:calc(var(--k,0)*45ms)}
+.in .grid>.tile:nth-child(1),.hl:nth-child(1){--k:1}.in .grid>.tile:nth-child(2),.hl:nth-child(2){--k:2}.in .grid>.tile:nth-child(3),.hl:nth-child(3){--k:3}.in .grid>.tile:nth-child(4),.hl:nth-child(4){--k:4}
+.in .grid>.tile:nth-child(5){--k:5}.in .grid>.tile:nth-child(6){--k:6}.in .grid>.tile:nth-child(7){--k:7}.in .grid>.tile:nth-child(8){--k:8}
+.in .grid>.tile:nth-child(n+9){--k:9}
+.go::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(var(--wh),.28) 50%,transparent 70%);transform:translateX(-120%)}
+@media(hover:hover){.go:hover::after{animation:sweep .9s ease}}
+#toast.on{animation:toast 2.2s ease forwards}
+.ring{animation:spin .9s linear infinite}
+.ringfg{transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)}
+.bar i{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+
+/* pengaturan 'kurangi gerakan' ada di muui.css */
